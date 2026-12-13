@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Shankar Calculator</title>
+<meta name="theme-color" content="#101218">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="assets/icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<nav><button data-tab="calc">Calculator</button><button data-tab="conv">Converter</button><button data-tab="hist">History</button><button data-tab="more">Settings</button></nav>
+<div id="update" hidden>A new version is ready. <button id="reload">Update now</button></div>
+<main>
+<section id="calc">
+ <div class="screen"><div id="expr" aria-live="polite"></div><div id="result">0</div>
+  <div class="row"><button id="mode">Scientific</button><button id="angle">DEG</button><button id="copy">Copy</button><button id="share">Share</button></div></div>
+ <div class="pads"><div id="sci" class="keys" hidden></div><div id="basic" class="keys"></div></div>
+</section>
+<section id="conv" hidden>
+ <label>Category<select id="cat"></select></label>
+ <label>From<input id="from" inputmode="decimal" autocomplete="off"><select id="u1"></select></label>
+ <button id="swap">Swap</button>
+ <label>To<input id="to" readonly><select id="u2"></select></label>
+ <button id="clear">Clear</button><p id="note"></p>
+ <a id="credit" href="https://www.exchangerate-api.com" hidden>Rates By Exchange Rate API</a>
+</section>
+<section id="hist" hidden><button id="wipe">Clear history</button><ul id="list"></ul></section>
+<section id="more" hidden>
+ <label>Light theme<input type="checkbox" id="light"></label>
+ <label>Vibration<input type="checkbox" id="vib"></label>
+ <label>Sound<input type="checkbox" id="snd"></label>
+ <label>Precision (digits)<select id="prec"><option>6</option><option>8</option><option>10</option><option>12</option></select></label>
+ <button id="full">Full screen</button><button id="install">Install app</button><p id="help" hidden>In Android Chrome, open the ⋮ menu and choose “Add to Home screen” or “Install app”.</p>
+ <h2>About</h2><p>Shankar Calculator 1.0.0, developed by Shankar Dalei.<br><a href="https://github.com/shankardaleibio">Contact on GitHub</a></p>
+ <h2>Privacy</h2><p>History and settings stay on this device. There are no accounts, ads or analytics. Currency rates are requested from open.er-api.com, which receives your IP address as any website does. GitHub Pages hosts the app and may log visits.</p>
+</section>
+</main>
+<script src="parser.js"></script><script src="app.js"></script>
+</body></html>

@@ -1,0 +1,22 @@
+:root{--bg:#101218;--text:#f4f5f8;--dim:#9ba1b0;--glass:#ffffff12;--edge:#ffffff24;--orange:#ff9419;color-scheme:dark}
+:root.light{--bg:#e9ebf1;--text:#181b23;--dim:#596072;--glass:#ffffffb0;--edge:#00000018;color-scheme:light}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;min-height:100dvh;font:16px Roboto,system-ui,sans-serif;color:var(--text);background:radial-gradient(circle at 90% 85%,#ff941933,transparent 45%),radial-gradient(circle at 0 20%,#5566aa33,transparent 45%),var(--bg);padding:env(safe-area-inset-top) 12px env(safe-area-inset-bottom)}
+nav,main{max-width:480px;margin:auto}nav{display:flex;justify-content:space-between;padding:8px 0}
+button,select,input{font:inherit;color:inherit;background:var(--glass);border:1px solid var(--edge);border-radius:99px;padding:8px 14px}
+option{background:var(--bg)}button{cursor:pointer;transition:transform .08s}button:active{transform:scale(.92)}
+:focus-visible{outline:2px solid var(--orange)}
+nav button{border:0;background:none;color:var(--dim)}nav .on{color:var(--text);background:var(--glass)}
+.screen{text-align:right;padding:8px 4px}#expr{min-height:3em;font-size:1.3rem;color:var(--dim);overflow-wrap:anywhere}
+#result{font-size:clamp(2rem,11vw,3.2rem);font-weight:300;overflow-wrap:anywhere}
+.row{display:flex;gap:6px;justify-content:flex-end;margin:8px 0;font-size:.85rem}
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:8px}
+#basic button{aspect-ratio:1.15;font-size:1.5rem;backdrop-filter:blur(12px);box-shadow:inset 0 1px var(--edge)}
+#sci button{padding:9px 0}.op{color:var(--orange)!important}
+#basic .eq{background:var(--orange);color:#17120b;border:0}
+#conv label,#more label{display:flex;gap:8px;align-items:center;justify-content:space-between;margin:14px 0;flex-wrap:wrap}
+#conv input{flex:1;min-width:0;width:8em;font-size:1.3rem}
+a{color:var(--orange)}p{color:var(--dim)}ul{list-style:none;padding:0}li button{width:100%;text-align:right;border-radius:16px;margin-bottom:8px;overflow-wrap:anywhere}
+#update{text-align:center}
+@media(orientation:landscape) and (max-height:600px){nav,main{max-width:900px}#calc:not([hidden]){display:grid;grid-template-columns:1fr 1.4fr;gap:12px}#basic button{aspect-ratio:auto;height:13vh}}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
