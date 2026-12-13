@@ -8,15 +8,14 @@
 - service-worker.js: offline cache and updates
 - manifest.json: install details and shortcut
 - offline.html: fallback page
-- assets/icons/: app icons
+- icon-192.png, icon-512.png: app icons
 
 ## Publish from an Android phone
 1. In Chrome, sign in to github.com and create a public repository named shankar-calculator.
 2. Unzip the download with your Files app.
-3. In the repository choose Add file > Upload files and upload the six code files, manifest.json and README.md.
-4. Icons: the phone picker cannot upload folders. Choose Add file > Create new file, name it assets/icons/readme.txt and commit. Open assets/icons and upload both PNGs there.
-5. Settings > Pages > Deploy from a branch > main > / (root) > Save.
-6. Open https://shankardaleibio.github.io/shankar-calculator/ and use Settings > Install app.
+3. In the repository choose Add file > Upload files and upload all the files.
+4. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+5. Open https://shankardaleibio.github.io/shankar-calculator/ and use Settings > Install app.
 
 For every update, change shankar-calc-v1 in service-worker.js to v2, v3 and so on.
 
